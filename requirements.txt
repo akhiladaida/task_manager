@@ -1,0 +1,8 @@
+anthropic
+streamlit
+psycopg2-binary
+sendgrid
+python-dotenv
+dateparser
+APScheduler
+pandas
